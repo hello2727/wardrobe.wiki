@@ -7,3 +7,6 @@
 # Development Language
 
 
+# Git branch strategy -> GitFlow
+
+
