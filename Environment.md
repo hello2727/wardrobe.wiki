@@ -4,7 +4,7 @@
 # Based Design Pattern 
 
 
-# Development Language
+# Development Language -> Kotlin
 
 
 # Git branch strategy -> GitFlow
