@@ -1,7 +1,4 @@
-# CI/CD tools 👍 
-
-
-# Based Design Pattern 
+# Design Pattern 
 
 
 # Development Language -> Kotlin
