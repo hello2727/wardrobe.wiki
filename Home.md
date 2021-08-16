@@ -4,4 +4,7 @@
 ## view binding skill
 [Databinding + viewBinding](https://developer.android.com/topic/libraries/data-binding?hl=ko)
 
+## DI(=dependency Injection)
+[Dagger + Hilt](https://developer.android.com/training/dependency-injection)
+
 [CI/CD tools](https://github.com/hello2727/just_setting/wiki/Environment)
