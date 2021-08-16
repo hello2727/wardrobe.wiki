@@ -2,7 +2,7 @@
 [GitFlow](https://github.com/hello2727/just_setting/wiki/Git-Flow)
 
 ## view binding skill
-[Databinding + viewBinding](https://developer.android.com/topic/libraries/data-binding?hl=ko)
+[Jetpack compose](https://developer.android.com/jetpack/compose?hl=ko)
 
 ## DI(=dependency Injection)
 [Dagger + Hilt](https://developer.android.com/training/dependency-injection)
