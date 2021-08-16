@@ -8,7 +8,7 @@
 [Dagger + Hilt](https://developer.android.com/training/dependency-injection)
 
 ## Design Pattern 
-[MVVVM]()
+[MVVM](https://github.com/hello2727/youtube-s-video-to-music-player-app/wiki/Design-Pattern)
 
 ## CI/CD(=Continuous Integration/Continuous Deliver)
 [CI/CD tools](https://github.com/hello2727/just_setting/wiki/Environment)
