@@ -7,5 +7,8 @@
 ## DI(=dependency Injection)
 [Dagger + Hilt](https://developer.android.com/training/dependency-injection)
 
+## Design Pattern 
+[MVVVM]()
+
 ## CI/CD(=Continuous Integration/Continuous Deliver)
 [CI/CD tools](https://github.com/hello2727/just_setting/wiki/Environment)
