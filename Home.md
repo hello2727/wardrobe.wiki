@@ -1,3 +1,6 @@
+## Development's language
+[Kotlin]
+
 ## Git strategy
 [GitFlow](https://github.com/hello2727/just_setting/wiki/Git-Flow)
 
